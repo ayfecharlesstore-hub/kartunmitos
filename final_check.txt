@@ -1,0 +1,14 @@
+mastered -> pub/ayam-berkokok.mp4: -14.1 LUFS, -1.3 dBTP
+render 69.80 s · voice 69.81 s · 2094 frames · voice sync offset +0 ms (similarity 0.99) · -16.3 LUFS / -1.9 dBTP
+FAIL  FLICKER frame 658 (21.93 s): brightness 107 -> 97 -> 108 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 1742 (58.07 s): brightness 112 -> 96 -> 112 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 1743 (58.10 s): brightness 96 -> 112 -> 96 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  SHIMMER area row 8/8 col 8/8 blinks 18x (first at 8.60 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 5/8 col 3/8 blinks 12x (first at 8.30 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 6/8 col 3/8 blinks 10x (first at 8.90 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 3/8 col 8/8 blinks 10x (first at 17.97 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 3/8 col 7/8 blinks 10x (first at 9.43 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 5/8 col 7/8 blinks 8x (first at 8.57 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.3 LUFS, true peak -1.9 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=9 warnings=1
