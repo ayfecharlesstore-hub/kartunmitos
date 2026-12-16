@@ -1,0 +1,18 @@
+{
+ "lang": "id",
+ "model": "/root/.cache/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+ "needs_roman": false,
+ "low_conf": [
+  "\"Itu @10.50s (0.15)",
+  "RT @41.58s (0.26)",
+  "RT @64.30s (0.49)"
+ ],
+ "script_fixes": [
+  "  fixed  'bulat -bulat.' -> 'bulat-bulat.' @ 30.98s",
+  "  fixed  'R .T.' -> 'RT' @ 41.58s",
+  "  fixed  'Bun' -> 'Bu' @ 43.12s",
+  "  fixed  'gang.' -> 'kampung.' @ 50.56s",
+  "  fixed  'Pelan -pelan,' -> 'Pelan-pelan,' @ 54.94s",
+  "  fixed  'satu -satu' -> 'satu-satu' @ 72.86s"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "lang": "id",
+ "model": "/root/.cache/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+ "needs_roman": false,
+ "low_conf": [],
+ "script_fixes": [
+  "  fixed  '12' -> 'dua belas' @ 0.36s",
+  "  fixed  'apa -apa' -> 'apa-apa' @ 15.64s",
+  "  fixed  'Kukuruyukk!' -> '\"Kukuruyuuuk!\"' @ 31.46s",
+  "  fixed  'Anak -anak' -> 'Anak-anak' @ 37.24s",
+  "  fixed  'tepak' -> 'tepat' @ 50.36s",
+  "  fixed  'Kesokan' -> 'Keesokan' @ 63.80s",
+  "  fixed  'satupun' -> 'satu pun' @ 66.84s"
+ ]
+}
