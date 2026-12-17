@@ -1,0 +1,12 @@
+mastered -> pub/jangan-duduk-di-depan-pintu.mp4: -14.1 LUFS, -1.5 dBTP
+render 65.00 s · voice 64.99 s · 1950 frames · voice sync offset +0 ms (similarity 1.00) · -16.0 LUFS / -2.6 dBTP
+FAIL  FLICKER frame 1331 (44.37 s): brightness 155 -> 170 -> 153 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  SHIMMER area row 2/8 col 3/8 blinks 11x (first at 2.00 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 1/8 col 4/8 blinks 6x (first at 2.03 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 3/8 col 5/8 blinks 5x (first at 10.77 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 3/8 col 3/8 blinks 4x (first at 20.60 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 3/8 col 2/8 blinks 4x (first at 28.33 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 2/8 col 7/8 blinks 4x (first at 2.20 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.0 LUFS, true peak -2.6 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=3 warnings=5
