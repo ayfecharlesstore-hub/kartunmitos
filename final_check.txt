@@ -1,0 +1,12 @@
+mastered -> pub/pulang-sebelum-magrib.mp4: -13.9 LUFS, -1.5 dBTP
+render 68.90 s · voice 68.91 s · 2067 frames · voice sync offset +0 ms (similarity 0.99) · -15.9 LUFS / -3.0 dBTP
+FAIL  FLICKER frame 195 (6.50 s): brightness 86 -> 96 -> 88 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 301 (10.03 s): brightness 111 -> 102 -> 109 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  SHIMMER area row 7/8 col 1/8 blinks 19x (first at 14.17 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 7/8 col 8/8 blinks 17x (first at 5.13 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 7/8 col 5/8 blinks 17x (first at 2.93 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 4/8 blinks 16x (first at 5.33 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 7/8 col 2/8 blinks 16x (first at 6.43 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 7/8 col 4/8 blinks 15x (first at 6.60 s) - shadow acne / z-fighting / popping prop?
+
+FINAL CHECK: FAIL  fails=8 warnings=0
