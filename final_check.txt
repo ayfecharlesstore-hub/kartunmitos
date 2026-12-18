@@ -1,0 +1,10 @@
+mastered -> pub/rezeki-dipatok-ayam.mp4: -14.0 LUFS, -1.4 dBTP
+render 63.87 s · voice 63.87 s · 1916 frames · voice sync offset +0 ms (similarity 1.00) · -15.9 LUFS / -1.8 dBTP
+FAIL  SHIMMER area row 4/8 col 7/8 blinks 7x (first at 1.73 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 2/8 col 2/8 blinks 7x (first at 29.73 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 8/8 blinks 5x (first at 17.07 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 3/8 col 7/8 blinks 5x (first at 1.97 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 2/8 col 5/8 blinks 5x (first at 1.87 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 2/8 col 4/8 blinks 5x (first at 1.80 s) - shadow acne / z-fighting / popping prop?
+
+FINAL CHECK: FAIL  fails=2 warnings=4
