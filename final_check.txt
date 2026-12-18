@@ -1,0 +1,12 @@
+mastered -> pub/jangan-menunjuk-kuburan.mp4: -14.1 LUFS, -1.4 dBTP
+render 66.03 s · voice 66.04 s · 1981 frames · voice sync offset +0 ms (similarity 1.00) · -16.0 LUFS / -2.6 dBTP
+FAIL  FLICKER frame 1735 (57.83 s): brightness 164 -> 149 -> 162 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  SHIMMER area row 8/8 col 5/8 blinks 8x (first at 2.07 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 1/8 blinks 8x (first at 1.97 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 5/8 col 5/8 blinks 8x (first at 4.83 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 1/8 col 4/8 blinks 8x (first at 2.13 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 5/8 col 6/8 blinks 7x (first at 19.90 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 3/8 col 1/8 blinks 7x (first at 4.57 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.0 LUFS, true peak -2.6 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=7 warnings=1
