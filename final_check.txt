@@ -1,0 +1,16 @@
+mastered -> pub/jangan-pakai-baju-hijau.mp4: -14.2 LUFS, -1.5 dBTP
+render 41.23 s · voice 41.25 s · 1237 frames · voice sync offset +1 ms (similarity 0.99) · -16.1 LUFS / -2.8 dBTP
+FAIL  FLICKER frame 762 (25.40 s): brightness 158 -> 151 -> 157 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 779 (25.97 s): brightness 150 -> 157 -> 150 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 797 (26.57 s): brightness 156 -> 149 -> 155 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 801 (26.70 s): brightness 149 -> 155 -> 149 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 821 (27.37 s): brightness 155 -> 148 -> 155 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  SHIMMER area row 8/8 col 4/8 blinks 17x (first at 0.40 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 3/8 blinks 17x (first at 0.10 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 8/8 blinks 16x (first at 24.00 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 7/8 blinks 15x (first at 0.17 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 2/8 blinks 15x (first at 0.40 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 6/8 blinks 14x (first at 0.40 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.1 LUFS, true peak -2.8 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=11 warnings=1
