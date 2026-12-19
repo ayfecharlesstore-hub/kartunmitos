@@ -1,0 +1,20 @@
+{
+ "lang": "id",
+ "model": "/root/.cache/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+ "needs_roman": false,
+ "low_conf": [
+  "pakai @0.64s (0.44)",
+  "\"Jok! @15.84s (0.32)",
+  "Priiit! @22.18s (0.37)"
+ ],
+ "script_fixes": [
+  "  fixed  'Niro Rokidul' -> 'Nyi Roro Kidul' @ 5.36s",
+  "  fixed  'teman -temannya' -> 'teman-temannya' @ 10.48s",
+  "  fixed  'Teman -temannya' -> 'Teman-temannya' @ 14.54s",
+  "  fixed  'Prit!' -> 'Priiit!' @ 22.18s",
+  "  fixed  'menyupluit keras -keras.' -> 'meniup peluit keras-keras.' @ 23.42s",
+  "  fixed  'menyaret' -> 'menyeret' @ 28.32s",
+  "  fixed  'kuyub' -> 'kuyup' @ 30.70s",
+  "  CHECK  heard 'diwarung oleh -oleh. Satu -satunya' vs script 'di warung oleh-oleh. Satu-satunya' @ 36.46s  (kept what was heard - listen and decide)"
+ ]
+}

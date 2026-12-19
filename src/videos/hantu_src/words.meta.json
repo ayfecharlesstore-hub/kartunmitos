@@ -1,0 +1,28 @@
+{
+ "lang": "id",
+ "model": "/root/.cache/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+ "needs_roman": false,
+ "low_conf": [
+  "Kalau @0.00s (0.30)",
+  "kuuuup, @14.84s (0.41)",
+  "\"Pak... @22.94s (0.04)"
+ ],
+ "script_fixes": [
+  "  fixed  'buruh' -> 'burung' @ 0.90s",
+  "  fixed  'pesang.' -> 'pesan.' @ 7.66s",
+  "  CHECK  heard 'Tiba -tiba, kuuuup, kuuuup. Sekor' vs script 'Tiba-tiba... \"Kuuuk... kuuuk...\" Seekor' @ 13.50s  (kept what was heard - listen and decide)",
+  "  fixed  'Pakaryo.' -> 'Pak Karyo.' @ 19.08s",
+  "  fixed  'Bukaryo' -> 'Bu Karyo' @ 21.68s",
+  "  fixed  'Pakaryo pura -pura' -> 'Pak Karyo pura-pura' @ 24.66s",
+  "  fixed  'Ibu -ibu' -> 'Ibu-ibu' @ 29.92s",
+  "  fixed  'bapak -bapak' -> 'Bapak-bapak' @ 31.60s",
+  "  fixed  'Kira -kira' -> '\"Kira-kira' @ 33.36s",
+  "  fixed  'Pakaryo' -> 'Pak Karyo' @ 39.12s",
+  "  fixed  'Harung' -> 'Karung' @ 45.00s",
+  "  fixed  'bolong -bolong.' -> 'bolong-bolong.' @ 45.72s",
+  "  fixed  'sia.' -> 'sial.' @ 48.08s",
+  "  fixed  'pemangsat' -> 'pemangsa' @ 51.30s",
+  "  fixed  'huntuknya.' -> 'untuknya.' @ 54.70s",
+  "  fixed  'Pakaryo' -> 'Pak Karyo' @ 56.16s"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "lang": "id",
+ "model": "/root/.cache/huggingface/hub/models--Systran--faster-whisper-medium/snapshots/08e178d48790749d25932bbc082711ddcfdfbc4f",
+ "needs_roman": false,
+ "low_conf": [
+  "\"Ah, @14.76s (0.31)"
+ ],
+ "script_fixes": [
+  "  fixed  'tepala.' -> 'kepala.' @ 5.60s",
+  "  CHECK  heard '' vs script 'Nenek langsung melotot.' @ 11.62s  (kept what was heard - listen and decide)",
+  "  fixed  'nyenggir.' -> 'nyengir.' @ 14.22s",
+  "  fixed  'Gulat' -> 'Bulat.' @ 21.66s",
+  "  fixed  'dinyin.' -> 'dingin.' @ 29.72s",
+  "  fixed  'remot.' -> 'remote.' @ 39.06s"
+ ]
+}
