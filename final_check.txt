@@ -1,0 +1,10 @@
+mastered -> pub/burung-hantu-di-atap.mp4: -14.1 LUFS, -1.5 dBTP
+render 61.97 s · voice 61.96 s · 1859 frames · voice sync offset +1 ms (similarity 0.99) · -16.0 LUFS / -3.4 dBTP
+FAIL  SHIMMER area row 5/8 col 7/8 blinks 7x (first at 5.97 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 2/8 blinks 6x (first at 11.97 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 8/8 col 1/8 blinks 6x (first at 12.70 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 8/8 col 6/8 blinks 4x (first at 21.80 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 7/8 col 7/8 blinks 4x (first at 5.87 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 7/8 blinks 4x (first at 5.93 s) - shadow acne / z-fighting / popping prop?
+
+FINAL CHECK: FAIL  fails=3 warnings=3
