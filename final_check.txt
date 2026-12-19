@@ -1,0 +1,11 @@
+mastered -> pub/jangan-duduk-di-atas-bantal.mp4: -14.2 LUFS, -1.6 dBTP
+render 47.00 s · voice 46.99 s · 1410 frames · voice sync offset +1 ms (similarity 0.99) · -16.2 LUFS / -1.0 dBTP
+warn  SHIMMER area row 8/8 col 1/8 blinks 5x (first at 20.83 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 1/8 blinks 4x (first at 12.93 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 8/8 blinks 4x (first at 2.83 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 4/8 blinks 4x (first at 3.87 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 1/8 blinks 4x (first at 7.40 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 5/8 blinks 4x (first at 30.70 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.2 LUFS, true peak -1.0 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: PASS  fails=0 warnings=7
