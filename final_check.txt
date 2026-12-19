@@ -1,0 +1,12 @@
+mastered -> pub/jangan-bersiul-malam-malam.mp4: -14.0 LUFS, -1.6 dBTP
+render 76.73 s · voice 76.75 s · 2302 frames · voice sync offset +0 ms (similarity 1.00) · -15.9 LUFS / -3.5 dBTP
+FAIL  FLICKER frame 1889 (62.97 s): brightness 99 -> 89 -> 100 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 1942 (64.73 s): brightness 93 -> 83 -> 94 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  SHIMMER area row 5/8 col 8/8 blinks 9x (first at 5.80 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 5/8 blinks 9x (first at 9.87 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 5/8 col 2/8 blinks 8x (first at 30.83 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 5/8 col 1/8 blinks 8x (first at 6.03 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 4/8 blinks 7x (first at 5.77 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 2/8 col 3/8 blinks 7x (first at 12.77 s) - shadow acne / z-fighting / popping prop?
+
+FINAL CHECK: FAIL  fails=8 warnings=0
