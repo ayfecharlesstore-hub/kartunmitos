@@ -1,0 +1,11 @@
+mastered -> pub/jangan-memakai-baju-merah-saat-hujan.mp4: -14.6 LUFS, -1.1 dBTP
+render 79.83 s · voice 79.82 s · 2395 frames · voice sync offset +5 ms (similarity 0.98) · -18.2 LUFS / -0.8 dBTP
+FAIL  SHIMMER area row 3/8 col 6/8 blinks 11x (first at 24.70 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 5/8 blinks 9x (first at 3.27 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 7/8 blinks 8x (first at 3.30 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 1/8 blinks 8x (first at 4.27 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 2/8 blinks 7x (first at 29.93 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 3/8 col 2/8 blinks 7x (first at 1.93 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -18.2 LUFS, true peak -0.8 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=6 warnings=1
