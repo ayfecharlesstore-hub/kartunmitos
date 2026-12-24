@@ -1,0 +1,11 @@
+mastered -> pub/jangan-keramas-saat-jumat-kliwon.mp4: -14.2 LUFS, -0.9 dBTP
+render 83.40 s · voice 83.41 s · 2502 frames · voice sync offset +0 ms (similarity 1.00) · -17.1 LUFS / -3.0 dBTP
+FAIL  SHIMMER area row 6/8 col 5/8 blinks 13x (first at 10.23 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 7/8 col 4/8 blinks 6x (first at 10.27 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 6/8 col 4/8 blinks 6x (first at 23.40 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 6/8 blinks 5x (first at 37.07 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 3/8 blinks 5x (first at 44.13 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 6/8 blinks 4x (first at 34.30 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -17.1 LUFS, true peak -3.0 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=3 warnings=4
