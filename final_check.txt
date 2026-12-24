@@ -1,0 +1,14 @@
+mastered -> pub/jangan-memakai-kukusan-di-kepala.mp4: -14.3 LUFS, -0.4 dBTP
+render 82.07 s · voice 82.08 s · 2462 frames · voice sync offset +2 ms (similarity 0.99) · -17.5 LUFS / -0.3 dBTP
+FAIL  FLICKER frame 744 (24.80 s): brightness 138 -> 130 -> 138 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 747 (24.90 s): brightness 138 -> 146 -> 139 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  FLICKER frame 748 (24.93 s): brightness 146 -> 139 -> 146 - look at the frame; a broken/tiled frame = render glitch -> re-render with --concurrency=1
+FAIL  SHIMMER area row 2/8 col 4/8 blinks 8x (first at 15.30 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 2/8 blinks 7x (first at 29.80 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 2/8 col 5/8 blinks 6x (first at 2.33 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 8/8 blinks 5x (first at 2.30 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 1/8 blinks 5x (first at 21.70 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 3/8 col 7/8 blinks 5x (first at 2.50 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -17.5 LUFS, true peak -0.3 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=6 warnings=4
