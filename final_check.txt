@@ -1,0 +1,11 @@
+mastered -> pub/jangan-makan-ceker-ayam.mp4: -14.1 LUFS, -1.4 dBTP
+render 80.30 s · voice 80.29 s · 2409 frames · voice sync offset +0 ms (similarity 0.99) · -16.9 LUFS / -2.2 dBTP
+FAIL  SHIMMER area row 4/8 col 7/8 blinks 8x (first at 18.53 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 8/8 col 6/8 blinks 5x (first at 2.57 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 8/8 col 1/8 blinks 5x (first at 12.43 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 7/8 col 3/8 blinks 5x (first at 2.47 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 4/8 blinks 5x (first at 2.57 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 4/8 blinks 5x (first at 25.63 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.9 LUFS, true peak -2.2 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=1 warnings=6
