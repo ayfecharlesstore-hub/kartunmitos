@@ -1,0 +1,82 @@
+# Ricks-clips render on GitHub Actions: the frames are split over parallel workers (Remotion, same engine as the
+# local render; 720x1280 by default, render.json scale 1 = 1080x1920), then joined with the SFX mix, checked with final_check.py, mastered to -14 LUFS, zipped together with the
+# video's metadata.txt (title, description, tags, hashtags) as <name>.zip, and pushed to the branch unduhan-<name>
+# (download link: https://github.com/<owner>/<repo>/raw/unduhan-<name>/<name>.zip). No phone copy here: Claude makes it
+# from the downloaded video and sends it in the chat. Triggered by a push to render-<name>,
+# made by tools/github_push.sh. Only push after the user said "render" and agreed to the upload.
+name: render
+on:
+  push:
+    branches: ['render-*']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json
+          r = json.load(open('render.json')); t = int(r['total_frames']); n = min(20, t // 60 + 1); s = -(-t // n)
+          print("matrix=" + json.dumps({"range": [f"{i*s}-{min(t, (i+1)*s) - 1}" for i in range(n) if i * s < t]}))
+          PY
+  frames:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core
+      - run: npx remotion browser ensure
+      - name: Render frames
+        run: |
+          set -e
+          V=$(jq -r .video render.json); LOOK=$(jq -r '.look // "lite"' render.json); SC=$(jq -r '.scale // 0.6666667' render.json)
+          VIDEO="$V" REMOTION_LOOK="$LOOK" npx remotion bundle src/index.ts --out-dir bundle
+          R="${{ matrix.range }}"
+          npx remotion render bundle Video frames --sequence --image-format=jpeg --jpeg-quality=94 --gl=swangle --frames="$R" --scale="$SC" --timeout=600000 --log=error
+          ls frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.range }}
+          path: frames
+          retention-days: 2
+          if-no-files-found: error
+  video:
+    needs: [plan, frames]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg python3-numpy zip
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: frames
+          merge-multiple: true
+      - name: Join, check, master, push
+        run: |
+          set -e
+          NAME=$(jq -r .name render.json); T=$(jq -r .total_frames render.json); VOICE=$(jq -r .voice render.json)
+          mkdir -p out pub
+          python3 src/engine/tools/assemble.py frames render/mix.wav out/raw.mp4 "$T"
+          python3 src/engine/tools/final_check.py out/raw.mp4 "$VOICE" --master "pub/$NAME.mp4" | tee pub/final_check.txt
+          grep -q "FAIL" pub/final_check.txt && echo "::warning::final_check reported FAIL, see final_check.txt" || true
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "pub/$NAME.mp4" | cut -d. -f1)
+          ffmpeg -v error -y -i "pub/$NAME.mp4" -vf "fps=1,scale=180:-1,tile=10x$(( (D + 10) / 10 ))" -frames:v 1 pub/qa_sheet.jpg
+          S=$(stat -c%s "pub/$NAME.mp4"); if [ "$S" -gt 95000000 ]; then ffmpeg -v error -y -i "pub/$NAME.mp4" -c:v libx264 -preset medium -crf 22 -pix_fmt yuv420p -c:a copy -movflags +faststart out/small.mp4 && mv out/small.mp4 "pub/$NAME.mp4"; fi   # GitHub refuses files over 100 MB
+          cp render/metadata.txt "pub/$NAME metadata.txt"
+          (cd pub && zip -q -0 "$NAME.zip" "$NAME.mp4" "$NAME metadata.txt" && rm "$NAME.mp4" "$NAME metadata.txt")
+          cd pub && git init -q && git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
+          git checkout -q -b "unduhan-$NAME" && git add -A && git commit -qm "Video $NAME"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "unduhan-$NAME"
+          echo "Branch unduhan-$NAME in ${{ github.repository }}" | tee -a "$GITHUB_STEP_SUMMARY"
