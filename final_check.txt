@@ -1,0 +1,11 @@
+mastered -> pub/jangan-keluar-masuk-lewat-jendela.mp4: -14.0 LUFS, -1.4 dBTP
+render 77.23 s · voice 77.22 s · 2317 frames · voice sync offset +0 ms (similarity 1.00) · -16.5 LUFS / -3.5 dBTP
+warn  SHIMMER area row 8/8 col 5/8 blinks 5x (first at 44.93 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 8/8 col 3/8 blinks 5x (first at 27.13 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 6/8 blinks 4x (first at 11.00 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 1/8 col 7/8 blinks 4x (first at 72.27 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 8/8 col 8/8 blinks 3x (first at 33.90 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 8/8 col 1/8 blinks 3x (first at 40.17 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.5 LUFS, true peak -3.5 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: PASS  fails=0 warnings=7
