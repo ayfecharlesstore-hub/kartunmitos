@@ -1,0 +1,11 @@
+mastered -> pub/jangan-bercermin-saat-hujan.mp4: -14.3 LUFS, -1.2 dBTP
+render 74.13 s · voice 74.14 s · 2224 frames · voice sync offset +5 ms (similarity 0.97) · -17.8 LUFS / -3.7 dBTP
+FAIL  SHIMMER area row 3/8 col 5/8 blinks 10x (first at 40.20 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 6/8 blinks 8x (first at 26.13 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 3/8 blinks 8x (first at 6.07 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 7/8 blinks 5x (first at 40.83 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 4/8 blinks 5x (first at 26.13 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 8/8 blinks 4x (first at 28.77 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -17.8 LUFS, true peak -3.7 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=3 warnings=4
