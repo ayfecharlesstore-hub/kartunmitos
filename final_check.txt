@@ -1,0 +1,11 @@
+mastered -> pub/jangan-makan-sebelum-mandi.mp4: -14.0 LUFS, -1.1 dBTP
+render 84.20 s · voice 84.21 s · 2526 frames · voice sync offset +5 ms (similarity 0.99) · -16.5 LUFS / -1.8 dBTP
+FAIL  SHIMMER area row 4/8 col 1/8 blinks 10x (first at 8.87 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 3/8 col 1/8 blinks 10x (first at 1.63 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 2/8 col 8/8 blinks 7x (first at 50.53 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 7/8 blinks 5x (first at 2.63 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 5/8 blinks 4x (first at 8.13 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 8/8 blinks 4x (first at 8.83 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.5 LUFS, true peak -1.8 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=3 warnings=4
