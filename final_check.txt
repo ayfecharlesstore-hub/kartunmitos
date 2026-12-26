@@ -1,0 +1,8 @@
+mastered -> pub/jangan-bertengkar-nanti-jadi-monyet.mp4: -14.4 LUFS, -0.7 dBTP
+render 94.00 s · voice 94.00 s · 2820 frames · voice sync offset +5 ms (similarity 0.99) · -17.9 LUFS / -1.2 dBTP
+warn  SHIMMER area row 5/8 col 8/8 blinks 4x (first at 40.97 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 5/8 blinks 4x (first at 44.87 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 8/8 blinks 3x (first at 7.77 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -17.9 LUFS, true peak -1.2 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: PASS  fails=0 warnings=4
