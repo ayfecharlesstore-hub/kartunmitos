@@ -1,0 +1,7 @@
+mastered -> pub/jangan-menjemur-baju-malam-hari.mp4: -14.3 LUFS, -1.2 dBTP
+render 93.63 s · voice 93.63 s · 2809 frames · voice sync offset +5 ms (similarity 0.99) · -16.9 LUFS / -0.4 dBTP
+warn  SHIMMER area row 5/8 col 2/8 blinks 4x (first at 23.33 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 3/8 col 6/8 blinks 3x (first at 62.07 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -16.9 LUFS, true peak -0.4 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: PASS  fails=0 warnings=3
