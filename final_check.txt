@@ -1,0 +1,11 @@
+mastered -> pub/jangan-memanggil-nama-di-hutan.mp4: -14.6 LUFS, -0.8 dBTP
+render 93.77 s · voice 93.78 s · 2813 frames · voice sync offset +5 ms (similarity 0.99) · -18.1 LUFS / -1.0 dBTP
+FAIL  SHIMMER area row 7/8 col 3/8 blinks 10x (first at 27.97 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 3/8 col 4/8 blinks 8x (first at 41.10 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 6/8 col 3/8 blinks 7x (first at 41.13 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 5/8 col 3/8 blinks 7x (first at 23.03 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 4/8 col 4/8 blinks 7x (first at 40.07 s) - shadow acne / z-fighting / popping prop?
+FAIL  SHIMMER area row 3/8 col 5/8 blinks 7x (first at 22.67 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -18.1 LUFS, true peak -1.0 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=6 warnings=1
