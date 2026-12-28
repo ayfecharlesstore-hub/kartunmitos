@@ -1,0 +1,5 @@
+mastered -> pub/jangan-mengambil-buah-di-kebun-orang.mp4: -14.6 LUFS, -1.0 dBTP
+render 95.83 s · voice 95.82 s · 2875 frames · voice sync offset +5 ms (similarity 0.99) · -17.5 LUFS / -0.4 dBTP
+warn  LOUD integrated -17.5 LUFS, true peak -0.4 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: PASS  fails=0 warnings=1
