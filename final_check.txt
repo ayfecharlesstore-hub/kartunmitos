@@ -1,0 +1,10 @@
+mastered -> pub/jangan-main-api-malam-hari.mp4: -14.4 LUFS, -0.9 dBTP
+render 93.30 s · voice 93.30 s · 2799 frames · voice sync offset +5 ms (similarity 1.00) · -17.6 LUFS / -2.0 dBTP
+FAIL  SHIMMER area row 4/8 col 3/8 blinks 10x (first at 30.20 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 3/8 blinks 3x (first at 39.03 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 5/8 col 3/8 blinks 3x (first at 39.03 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 7/8 blinks 3x (first at 32.57 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 3/8 col 4/8 blinks 3x (first at 47.10 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -17.6 LUFS, true peak -2.0 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=1 warnings=5
