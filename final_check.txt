@@ -1,0 +1,11 @@
+mastered -> pub/jangan-lupa-menyampaikan-pesan-orang.mp4: -14.6 LUFS, -0.8 dBTP
+render 90.17 s · voice 90.16 s · 2705 frames · voice sync offset +5 ms (similarity 0.99) · -17.6 LUFS / -0.0 dBTP
+FAIL  SHIMMER area row 5/8 col 4/8 blinks 8x (first at 39.50 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 1/8 blinks 4x (first at 63.50 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 2/8 col 8/8 blinks 4x (first at 37.53 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 1/8 col 2/8 blinks 4x (first at 37.40 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 5/8 blinks 3x (first at 2.50 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 6/8 blinks 3x (first at 61.90 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -17.6 LUFS, true peak -0.0 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: FAIL  fails=1 warnings=6
