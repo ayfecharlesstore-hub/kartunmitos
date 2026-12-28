@@ -1,0 +1,10 @@
+mastered -> pub/jangan-memandikan-kucing-di-dalam-rumah.mp4: -14.3 LUFS, -0.9 dBTP
+render 97.80 s · voice 97.80 s · 2934 frames · voice sync offset +5 ms (similarity 0.99) · -17.3 LUFS / -0.9 dBTP
+warn  SHIMMER area row 5/8 col 2/8 blinks 5x (first at 26.63 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 1/8 blinks 4x (first at 9.10 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 6/8 col 1/8 blinks 3x (first at 9.27 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 4/8 col 4/8 blinks 3x (first at 17.13 s) - shadow acne / z-fighting / popping prop?
+warn  SHIMMER area row 1/8 col 5/8 blinks 3x (first at 63.17 s) - shadow acne / z-fighting / popping prop?
+warn  LOUD integrated -17.3 LUFS, true peak -0.9 dBTP (target -14 / <= -1) - use --master
+
+FINAL CHECK: PASS  fails=0 warnings=6
