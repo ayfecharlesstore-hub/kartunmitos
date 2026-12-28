@@ -1,0 +1,18 @@
+// KEY TIMES on the voice clock (from the word timings), shared by stage, look, takes and sfx.
+import {WORDS} from './timeline';
+const idx = (word: string, n: number): number => { let k = 0; for (let i = 0; i < WORDS.length; i++) if (WORDS[i][0].toLowerCase().replace(/[^a-z]/g, '') === word && ++k === n) return i; throw new Error(`word ${word}#${n}`); };
+export const w = (word: string, n = 1): number => WORDS[idx(word, n)][1], wE = (word: string, n = 1): number => WORDS[idx(word, n)][2];
+export const T = {jangan: w('jangan'), duduk: w('duduk'), rumahE: wE('rumah'), nanti: w('nanti'), malaikat: w('malaikat'), tidak: w('tidak'), lewatE: wE('lewat'),
+  sore: w('sore'), becce: w('becce'), panggungE: wE('panggung'), ia: w('ia'), makan: w('makan'), rebusE: wE('rebus'), nenek: w('nenek'), menegur: w('menegur'), pelanE: wE('pelan'),
+  jangan2: w('jangan', 2), tangga3: w('tangga', 3), becce2E: wE('becce', 2), nanti2: w('nanti', 2), malaikat2: w('malaikat', 2), tidak2: w('tidak', 2), lewat2E: wE('lewat', 2),
+  tawa: 21.68, malaikat3: w('malaikat', 3), punya: w('punya'), nekE: wE('nek'), lewat3: w('lewat', 3), sajaE: wE('saja'), becce3: w('becce', 3), tetap: w('tetap'), sanaE: wE('sana'), angin: w('angin'), sejuk: w('sejuk'), sekaliE: wE('sekali'),
+  lama: w('lamalama'), lamaE: wE('lamalama'), ia2: w('ia', 2), tertidur: w('tertidur'), memeluk: w('memeluk'), jagung2E: wE('jagung', 2), hari: w('hari'), gelapE: wE('gelap'), becce4: w('becce', 4), terbangun: w('terbangun'), terbangunE: wE('terbangun'), gasp: 41.03,
+  bawah: w('bawah'), tangga4E: wE('tangga', 4), ada: w('ada'), putih: w('putih'), bersinar: w('bersinar'), bersinarE: wE('bersinar'), sayapnya: w('sayapnya'), terbuka: w('terbuka'), lebarE: wE('lebar'),
+  ma: w('ma'), malaikat4: w('malaikat', 4), malaikat4E: wE('malaikat', 4), maaf: w('maaf'), maafE: wE('maaf'), aku: w('aku'), pindah: w('pindah'), sekarangE: wE('sekarang'), silakan: w('silakan'), lewat4E: wE('lewat', 4),
+  sosok2: w('sosok', 2), naik: w('naik'), anak: w('anak'), tangga5E: wE('tangga', 5), lalu: w('lalu'), menjawabE: wE('menjawab'), kwaak: w('kwaaak'), kwaakE: wE('kwaaak'), tawa2: 59.66, tawa2E: 60.25,
+  nenek2: w('nenek', 2), tertawa: w('tertawa'), lampu: w('lampu'), halamanE: wE('halaman'), itu3: w('itu', 3), bukan: w('bukan'), malaikat5E: wE('malaikat', 5), becce5E: wE('becce', 5), itu4: w('itu', 4), angsa: w('angsa'), nenek3E: wE('nenek', 3), dia: w('dia'), mau: w('mau'), jagungmu: w('jagungmu'), jagungmuE: wE('jagungmu'),
+  tangga6: w('tangga', 6), tempat: w('tempat'), lewat5E: wE('lewat', 5), kalau: w('kalau'), situE: wE('situ'), orang3: w('orang', 3), tersandung: w('tersandung'), tersandungE: wE('tersandung'), dan: w('dan'), jatuh: w('jatuh'), jatuhE: wE('jatuh'), jadi: w('jadi'), duduklah: w('duduklah'), terasE: wE('teras'),
+  mungkin: w('mungkin'), mitosE: wE('mitos'), tapi: w('tapi'), menghalangi: w('menghalangi'), orang4E: wE('orang', 4), itu7: w('itu', 7), pentingE: wE('penting'),
+  sejak: w('sejak'), becce6: w('becce', 6), teras2E: wE('teras', 2), dan2: w('dan', 2), angsanyaE: wE('angsanya'), sekarang2: w('sekarang', 2), dia2: w('dia', 2), tangga7E: wE('tangga', 7), dan3: w('dan', 3), berani: w('berani'), lewat6E: wE('lewat', 6)};
+/** dusk falls; the glow appears; the wings open; the figure steps up one tread; the glow is gone; the goose snatches the corn */
+export const GELAP: [number, number] = [T.jagung2E + 0.1, T.gelapE + 0.1], MUNCUL: [number, number] = [T.terbangunE + 0.1, T.bawah], BUKA: [number, number] = [T.sayapnya + 0.1, T.terbuka + 0.35], NAIK: [number, number] = [T.naik - 0.05, T.anak + 0.05], TERANG = T.kwaak - 0.03, SAMBAR: [number, number] = [T.jagungmu - 0.05, T.jagungmu + 0.3];

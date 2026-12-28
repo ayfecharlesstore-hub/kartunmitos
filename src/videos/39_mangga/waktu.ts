@@ -1,0 +1,23 @@
+// KEY TIMES on the voice clock (from the word timings), shared by stage, look, takes and sfx.
+import {WORDS} from './timeline';
+const idx = (word: string, n: number): number => { let k = 0; for (let i = 0; i < WORDS.length; i++) if (WORDS[i][0].toLowerCase().replace(/[^a-z]/g, '') === word && ++k === n) return i; throw new Error(`word ${word}#${n}`); };
+export const w = (word: string, n = 1): number => WORDS[idx(word, n)][1], wE = (word: string, n = 1): number => WORDS[idx(word, n)][2];
+export const T = {jangan: w('jangan'), mengambil: w('mengambil'), orangE: wE('orang', 2), nanti: w('nanti'), bengkak: w('bengkak'), bengkakE: wE('bengkak'),
+  siang: w('siang'), ujang: w('ujang'), melihat: w('melihat'), mangga: w('mangga'), dadangE: wE('dadang'), gantung: w('bergelantungan'), gantungE: wE('bergelantungan'), hijau: w('hijau'), besar2: w('besarbesar'), besar2E: wE('besarbesar'),
+  abah: w('abah'), menegur: w('menegur'), pelanE: wE('pelan'), jangan2: w('jangan', 2), ujang2: w('ujang', 2), ujang2E: wE('ujang', 2), nanti2: w('nanti', 2), bengkak2E: wE('bengkak', 2), tawa: 20.7, mangga2: w('mangga', 2), masuk: w('masuknya'), bahE: wE('bah'), bukan: w('bukan'), kebun3E: wE('kebun', 4),
+  begitu: w('begitu'), pergiE: wE('pergi'), ujang3: w('ujang', 3), memanjat: w('memanjat'), pagarE: wE('pagar'), satu: w('satu'), satuE: wE('mangga', 3), dua: w('dua'), duaE: wE('mangga', 4), lima: w('lima'), limaE: wE('mangga', 5), semua: w('semuanya'), habis: w('habis'), dimakanE: wE('dimakan'),
+  sore: w('sore'), soreE: wE('harinya'), kru1: w('krucuk'), kru1E: wE('krucuk'), kru2: w('krucuk', 2), kru2E: wE('krucuk', 2), gasp: 38.57, perut: w('perut'), membesar: w('membesar'), membesarE: wE('membesar'), makin: w('makin'), besar: w('besar'), besarE: wE('besar'), dan2: w('makin', 2), bulat: w('bulat'), bulatE: wE('bulat'), seperti: w('seperti'), balon: w('balon'), balonE: wE('balon'),
+  abah3: w('abah', 3), abah3E: wE('abah', 3), perutku: w('perutku'), bengkak3E: wE('bengkak', 3), aku: w('aku'), kutukan: w('kutukan'), mangga6E: wE('mangga', 6),
+  ujang5: w('ujang', 5), berlari: w('berlari'), dadang2E: wE('dadang', 2), mang3: w('mang', 3), maaf: w('maaf'), maafE: wE('maaf'), aku2: w('aku', 2), mengambil2: w('mengambil', 2), mangga7: w('mangga', 7), dadang3E: wE('dadang', 3), tiba: w('tibatiba'), tibaE: wE('tibatiba'), duut: w('duuuuut'), duutE: wE('duuuuut'), tawa2: 58.69, perutnya2: w('perutnya', 2), kempes: w('kempes'), kempesE: wE('kempes'),
+  mang5: w('mang', 5), tertawa: w('tertawa'), tertawaE: wE('tertawa'), itu: w('itu', 2), bukan2: w('bukan', 2), kutukan2: w('kutukan', 2), ujang6E: wE('ujang', 6), itu2: w('itu', 3), angin: w('angin'), anginE: wE('angin'), manggaku: w('manggaku'), mentah: w('mentah'), mentahE: wE('mentah'), kamu: w('kamu'), lima2: w('lima', 2), lima2E: wE('lima', 2),
+  lain: w('lain'), minta: w('minta'), duluE: wE('dulu', 2), pasti: w('pasti'), beri: w('beri'), beriE: wE('beri'), dan5: w('pilihkan'), matang: w('matang'), matangE: wE('matang'), mungkin: w('mungkin'), mitos: w('mitos'), mitosE: wE('mitos'), tapi: w('tapi'), meminta: w('meminta'), izin: w('izin'), mengambil3E: wE('mengambil', 3), itu5: w('itu', 5), pentingE: wE('penting'),
+  sejak: w('sejak'), selalu: w('selalu'), izin2: w('izin', 2), izin2E: wE('izin', 2), dan6: w('dadang', 5), dadang5E: wE('dadang', 5), setiap: w('setiap'), datangE: wE('datang'), ia: w('ia'), memberi: w('memberi'), mangga8: w('mangga', 8), matang2E: wE('matang', 2), lalu: w('lalu'), laluE: wE('lalu'), cepat: w('cepatcepat'), menutup: w('menutup'), hidung: w('hidung'), hidungE: wE('hidung')};
+/** Abah walks home; Ujang goes to the fence, jumps up on it */
+export const PERGI: [number, number] = [T.begitu - 0.3, 27.35], KE_PAGAR: [number, number] = [T.begitu + 0.95, T.ujang3 + 0.05], LOMPAT: [number, number] = [T.memanjat + 0.02, T.pagarE - 0.1];
+/** mango i leaves the branch at PETIK[i], is at his mouth TERBANG later, its stone drops at BUANG[i] */
+export const PETIK = [T.satu - 0.12, T.dua - 0.38, T.lima - 0.39, T.semua - 0.37, T.habis - 0.34], TERBANG = 0.3, BUANG = [T.satuE - 0.02, T.duaE - 0.25, T.semua - 0.55, T.habis - 0.52, T.dimakanE - 0.55];
+/** the belly */
+export const TUMBUH: [number, number, number][] = [[T.perut + 0.35, 0.45, 0.86], [T.makin + 0.25, 0.4, 1.08], [T.dan2 + 0.05, 0.4, 1.3], [T.seperti + 0.1, 0.5, 1.6]];
+export const LARI: [number, number] = [49.86, T.dadang2E + 0.05], NAIK: [number, number] = [T.duut + 0.02, T.duut + 0.62], TURUN: [number, number] = [T.tawa2 + 0.1, T.perutnya2 + 0.12];
+export const BERI: [number, number] = [T.memberi + 0.1, T.mangga8 + 0.05], PUT = T.lalu + 0.12, HIDUNG = T.cepat - 0.12;
+export const AKHIR = 83.65;
